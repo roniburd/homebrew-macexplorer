@@ -1,8 +1,8 @@
 cask "macexplorer" do
-  version "0.13.1"
-  sha256 "0dee5323baf20539ae176f2026585ae3691793cd6d881c8422760f470874a964"
+  version "0.14.0"
+  sha256 "bfcaa96d3111f95201f6d364790169efa3f7350795d3e3493d32800f4be741f8"
 
-  url "https://github.com/roniburd/macExplorer/releases/download/v0.13.1/MacExplorer-0.13.1.zip"
+  url "https://github.com/roniburd/macExplorer/releases/download/v0.14.0/MacExplorer-0.14.0.zip"
   name "MacExplorer"
   desc "Windows Explorer-style file manager"
   homepage "https://github.com/roniburd/macExplorer"
